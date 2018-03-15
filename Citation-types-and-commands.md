@@ -1,4 +1,4 @@
-# Citation types
+## Citation types
 |Type|Author-date|Numeric|Note|
 |-|-|-|-|
 | Default|(Doe 2018)| [12]|Note: John Doe, My Life (2018).|
