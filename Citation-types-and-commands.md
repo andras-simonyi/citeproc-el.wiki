@@ -1,4 +1,5 @@
 # Citation types
 |Description|Author-date|Numeric|Note|
 |-|-|-|-|
-| Default citation|(Doe 2018)| [1]|Note: John Doe, My Life (Chicago: Doe Press, 2018).|
+| Default|(Doe 2018)| [12]|Note: John Doe, My Life.|
+| Bare (without affixes/brackets)|Doe 2018| 12 |In-text: John Doe, My Life| 
