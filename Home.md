@@ -1,9 +1,7 @@
 ## Development
-Ideas and useful information for the further development of citeproc-el:
+Ideas and useful information for the further development of citeproc-el and related software:
 
-[Citation types and commands](https://github.com/andras-simonyi/citeproc-el/wiki/Citation-types-and-commands)
-
-
-
-
+- [Citation types and commands](https://github.com/andras-simonyi/citeproc-el/wiki/Citation-types-and-commands)
+- Bibliography formats 
+- CSL extensions
 
