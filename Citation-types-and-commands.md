@@ -5,9 +5,9 @@
 | Bare|Doe 2018| 12 |Text: John Doe, My Life (2018)|
 | Textual| Doe (2018) | ? | Text: John Doe ; Note: My Life (2018).|
 
-Note-type citations behave differently inside a note:
+Note-type citations behave differently in a note:
 
-|Type|Note|
+|Type|Note-type citation in a note|
 |-|-|
 | Default| John Doe, My Life (2018).|
 | Bare|John Doe, My Life (2018)|
