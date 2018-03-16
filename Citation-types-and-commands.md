@@ -3,7 +3,7 @@
 |-|-|-|-|
 | Default|(Doe 2018)| [12]|Note: John Doe, My Life (2018).|
 | Bare|Doe 2018| 12 |Text: John Doe, My Life (2018)|
-| Textual| Doe (2018) | ? | Text: John Doe ; Note: My Life (2018).|
+| Textual| Doe (2018) | Doe [12] | Text: John Doe ; Note: My Life (2018).|
 
 Note-type citations behave differently in a note:
 
