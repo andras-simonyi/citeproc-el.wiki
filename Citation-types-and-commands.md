@@ -11,4 +11,4 @@ Note-type citations behave differently in a note:
 |-|-|
 | Default| John Doe, My Life (2018).|
 | Bare|John Doe, My Life (2018)|
-| Textual| ?|
+| Textual| John Doe (My Life [2018])|
