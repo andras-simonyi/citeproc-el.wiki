@@ -15,8 +15,8 @@ Note-type citations behave differently in a note:
 
 ### Citation commands
 
-| Type    | plain BibTeX | natbib | biblatex | org wip-cite |
-|---------|--------------|--------|----------|--------------|
-| Default | \cite        | \citep |          | (cite)       |
-| Bare    | N/A          |        |          | cite         |
-| Textual | N/A          | \citet |          | N/A          |
+| Type    | plain BibTeX | natbib   | biblatex   | org (wip-cite) | org (proposal) |
+|---------|--------------|----------|------------|----------------|----------------|
+| Default | \cite        | \citep   | \parencite | (cite)         | cite           |
+| Bare    | N/A          | \citealt | \cite      | cite           | ?              |
+| Textual | N/A          | \citet   | \textcite  | N/A            | ?              |
