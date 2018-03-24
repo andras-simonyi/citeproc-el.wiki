@@ -23,4 +23,4 @@ Note-type citations behave differently in a note:
 | Bare         | N/A          | \citealt | \cite       | cite           | bcite          |
 | Textual      | N/A          | \citet   | \textcite   | N/A            | tcite          |
 | Def. + s.a.  | N/A          | N/A      | \parencite* | N/A            | cite*          |
-| Bare. + s.a. | N/A          | N/A      | \cite*      | N/A            | bcite*         |
+| Bare + s.a. | N/A          | N/A      | \cite*      | N/A            | bcite*         |
