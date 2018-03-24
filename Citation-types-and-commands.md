@@ -17,10 +17,10 @@ Note-type citations behave differently in a note:
 
 ### Citation commands
 
-| Type         | plain BibTeX | natbib   | biblatex    | org (wip-cite) | org (proposal) |
-|--------------|--------------|----------|-------------|----------------|----------------|
-| Default      | \cite        | \citep   | \parencite  | (cite)         | cite           |
-| Bare         | N/A          | \citealt | \cite       | cite           | bcite          |
-| Textual      | N/A          | \citet   | \textcite   | N/A            | tcite          |
-| Def. + s.a.  | N/A          | N/A      | \parencite* | N/A            | cite*          |
-| Bare. + s.a. | N/A          | N/A      | \cite*      | N/A            | bcite*         |
+| Type         | plain BibTeX | natbib   | biblatex   | org (wip-cite) | org (proposal) |
+|--------------|--------------|----------|------------|----------------|----------------|
+| Default      | \cite        | \citep   | \autocite  | (cite)         | cite           |
+| Bare         | N/A          | \citealt | \cite      | cite           | bcite          |
+| Textual      | N/A          | \citet   | \textcite  | N/A            | tcite          |
+| Def. + s.a.  | N/A          | N/A      | \autocite* | N/A            | cite*          |
+| Bare. + s.a. | N/A          | N/A      | \cite*     | N/A            | bcite*         |
