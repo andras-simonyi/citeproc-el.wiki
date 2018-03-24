@@ -1,9 +1,11 @@
 ### Citation types
-| Type    | Author-date | Numeric  | Note                                   |
-|---------|-------------|----------|----------------------------------------|
-| Default | (Doe 2018)  | [12]     | Note: John Doe, My Life (2018).        |
-| Bare    | Doe 2018    | 12       | Text: John Doe, My Life (2018)         |
-| Textual | Doe (2018)  | Doe [12] | Text: John Doe ; Note: My Life (2018). |
+| Type                   | Author-date | Numeric  | Note                                   |
+|------------------------|-------------|----------|----------------------------------------|
+| Default                | (Doe 2018)  | [12]     | Note: John Doe, My Life (2018).        |
+| Bare                   | Doe 2018    | 12       | Text: John Doe, My Life (2018)         |
+| Textual                | Doe (2018)  | Doe [12] | Text: John Doe ; Note: My Life (2018). |
+| Def. + suppressed auth | (2018)      | [12]     | Note:  My Life (2018).                 |
+| Bar. + suppressed auth | 2018        | 12       | Text:  My Life (2018)                  |
 
 Note-type citations behave differently in a note:
 
@@ -20,3 +22,4 @@ Note-type citations behave differently in a note:
 | Default | \cite        | \citep   | \parencite | (cite)         | cite           |
 | Bare    | N/A          | \citealt | \cite      | cite           | ?              |
 | Textual | N/A          | \citet   | \textcite  | N/A            | ?              |
+
