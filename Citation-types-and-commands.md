@@ -24,3 +24,5 @@ Note-type citations behave differently in a note:
 | Textual      | N/A          | \citet   | \textcite  | N/A            | citet          |
 | Def. + s.a.  | N/A          | N/A      | \autocite* | N/A            | cite*          |
 | Bare. + s.a. | N/A          | N/A      | \cite*     | N/A            | cite*-         |
+| Literal      | N/A          | N/A      | \mancite   | N/A            | cite=          |
+| Add to bib.  | N/A          | N/A      | \nocite    | N/A            | nocite         |
