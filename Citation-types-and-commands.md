@@ -20,7 +20,7 @@ Note-type citations behave differently in a note:
 | Type         | plain BibTeX | natbib   | biblatex   | org (wip-cite) | org (proposal) |
 |--------------|--------------|----------|------------|----------------|----------------|
 | Default      | \cite        | \citep   | \autocite  | (cite)         | cite           |
-| Bare         | N/A          | \citealt | \cite      | cite           | bcite          |
-| Textual      | N/A          | \citet   | \textcite  | N/A            | tcite          |
+| Bare         | N/A          | \citealt | \cite      | cite           | cite-          |
+| Textual      | N/A          | \citet   | \textcite  | N/A            | citet          |
 | Def. + s.a.  | N/A          | N/A      | \autocite* | N/A            | cite*          |
-| Bare. + s.a. | N/A          | N/A      | \cite*     | N/A            | bcite*         |
+| Bare. + s.a. | N/A          | N/A      | \cite*     | N/A            | cite*-         |
