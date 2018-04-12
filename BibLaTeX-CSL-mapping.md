@@ -1,14 +1,14 @@
 # Item Types
 
-|biblatex|CSL|
-|-|-|
-|||
+|biblatex|CSL|Notes|
+|-|-|-|
+||||
 
 
 
 # Fields
 
-|biblatex|CSL|
-|-|-|
-|||
+|biblatex|CSL|Notes|
+|-|-|-|
+||||
 
