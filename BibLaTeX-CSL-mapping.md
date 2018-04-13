@@ -2,41 +2,63 @@
 
 |biblatex|CSL|Notes|
 |-|-|-|
-|article|article-journal|possibly problematic as CSL distinguishes between different types of articles|
+|article|article-journal,article-magazine,article-newspaper|In pandoc-citeproc the mapping depends upon the field `entrysubtype`. Is this possible in citeproc-el as well?|
 |book|book||
 |mvbook|book||
 |inbook|chapter||
 |bookinbook|chapter|lossy mapping; bookinbook "is similar to @inbook but intended for works originally published as a stand-alone book".|
 |suppbook|chapter|lossy mapping; "Supplemental material in a @book. This type is closely related to the @inbook entry type. While @inbook is primarily intended for a part of a book with its own title (e. g., a single essay in a collection of essays by the same author), this type is provided for elements such as prefaces, introductions, forewords, afterwords, etc. which often have a generic title only. Style guides may require such items to be formatted differently from other @inbook items."|
-|booklet|||
+|booklet|pamphlet/report|pandoc-citeproc uses `pamphlet`. Could `report` be a better option?|
 |collection|book||
 |mvcollection|book||
 |incollection|chapter||
 |suppcollection|chapter|lossy mapping; see suppbook|
-|manual|||
-|misc|||
+|manual|book||
+|misc|?|Can we map to a generic type?|
 |online|webpage||
 |electronic|webpage|Alias for online|
 |www|webpage|Alias for online|
-|patent|||
-|periodical|||
-|suppperiodical|||
-|proceedings|||
-|mvproceedings|||
-|inproceedings|||
+|patent|patent||
+|periodical|book|pandoc-citeproc maps to `article-journal`, `article-magazine` or `article-newspaper`. However, biblatex's `periodical` refers to "an complete issue of a periodical, such as a special issue of a journal."|
+|suppperiodical|article-journal,article-magazine,article-newspaper|see `article`|
+|proceedings|book||
+|mvproceedings|book||
+|inproceedings|paper-conference||
 |conference||Alias for inproceedings|
-|reference|||
-|mvreference|||
-|inreference|||
-|report|||
-|techreport||Alias for report with type field set to "technical report"|
+|reference|book||
+|mvreference|book||
+|inreference|entry-encyclopedia||
+|report|report||
+|techreport|report|Alias for report with type field set to "technical report"|
 |set||not supported|
-|thesis|||
-|mastersthesis||Alias for thesis with type field set to "Master's thesis"|
-|phdthesis||Alias for thesis with type field set to "PhD thesis"|
-|unpublished|||
-|xdata||not supported|
+|thesis|thesis||
+|mastersthesis|thesis|Alias for thesis with `type` field default: "Master's thesis"|
+|phdthesis|thesis|Alias for thesis with `type` field default: "PhD thesis"|
+|unpublished|manuscript||
+|xdata||special item type: "@xdata entries hold data which may be inherited by other entries using the xdata field. Entries of this type only serve as data containers; they may not be cited or added to the bibliography."|
 |custom[a-f]||not supported|
+
+Biblatex also has a few non-supported item type, i.e. they are declared in the data model, but the standard styles do not support them. (Other styles might support them though.) 
+
+|biblatex|CSL|Notes|
+|-|-|-|
+|artwork|||
+|audio|||
+|commentary|||
+|image|||
+|jurisdiction|||
+|legislation|||
+|legal|||
+|letter|||
+|movie|||
+|music|||
+|performance|||
+|review|||
+|software|||
+|standard|||
+|video|||
+
+What is more, some styles (e.g. biblatex-mla, biblatex-chicago, biblatex-apa) declare even more item types (and fields), or redefine the standard item types (and fields). Can we reasonably cover this?
 
 
 # Fields
