@@ -66,7 +66,7 @@ What is more, some styles (e.g. biblatex-mla, biblatex-chicago, biblatex-apa) de
 |biblatex|CSL|Notes|
 |-|-|-|
 |abstract|||
-|addendum|||
+|addendum|addendum||
 |afterword|||
 |annotation|||
 |annotator|||
@@ -80,8 +80,8 @@ What is more, some styles (e.g. biblatex-mla, biblatex-chicago, biblatex-apa) de
 |chapter|||
 |commentator|||
 |date|||
-|doi|||
-|edition|||
+|doi|doi||
+|edition|edition||
 |editor|editor||
 |editora|||
 |editorb|||
@@ -157,8 +157,8 @@ What is more, some styles (e.g. biblatex-mla, biblatex-chicago, biblatex-apa) de
 |urldate|||
 |venue|||
 |version|||
-|volume|||
-|volumes|||
+|volume|volume||
+|volumes|volumes||
 |year|||
 |crossref|||
 |entryset|||
