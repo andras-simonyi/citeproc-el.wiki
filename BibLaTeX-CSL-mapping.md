@@ -70,9 +70,9 @@ What is more, some styles (e.g. biblatex-mla, biblatex-chicago, biblatex-apa) de
 |afterword|||
 |annotation|||
 |annotator|||
-|author|||
+|author|author||
 |authortype|||
-|bookauthor|||
+|bookauthor|containerauthor||
 |bookpagination|||
 |booktitle|||
 |booksubtitle|||
@@ -82,7 +82,7 @@ What is more, some styles (e.g. biblatex-mla, biblatex-chicago, biblatex-apa) de
 |date|||
 |doi|||
 |edition|||
-|editor|||
+|editor|editor||
 |editora|||
 |editorb|||
 |editorc|||
@@ -133,11 +133,11 @@ What is more, some styles (e.g. biblatex-mla, biblatex-chicago, biblatex-apa) de
 |origlocation|||
 |origpublisher|||
 |origtitle|||
-|pages|||
+|pages|pages||
 |pagetotal|||
 |pagination|||
-|part|||
-|publisher|||
+|part|part||
+|publisher|publisher||
 |pubstate|||
 |reprinttitle|||
 |series|||
@@ -151,7 +151,7 @@ What is more, some styles (e.g. biblatex-mla, biblatex-chicago, biblatex-apa) de
 |title|||
 |subtitle|||
 |titleaddon|||
-|translator|||
+|translator|translator||
 |type|||
 |url|||
 |urldate|||
