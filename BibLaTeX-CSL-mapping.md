@@ -160,31 +160,31 @@ What is more, some styles (e.g. biblatex-mla, biblatex-chicago, biblatex-apa) de
 |volume|volume||
 |volumes|volumes||
 |year|||
-|crossref|||
-|entryset|||
-|execute|||
-|gender|||
+|crossref||Inherits data from a parent entry. Can we parse this?|
+|entryset||not supported|
+|execute||not supported|
+|gender||not supported|
 |langid|||
 |langidopts|||
-|indexsorttitle|||
+|indexsorttitle||not supported|
 |keywords|||
-|options|||
-|presort|||
-|related|||
-|relatedoptions|||
-|relatedtype|||
-|relatedstring|||
-|sortkey|||
-|sortname|||
-|sortshorthand|||
-|sorttitle|||
-|xdata|||
-|xref|||
-|name[a-c]|||
-|name[a-c]type|||
-|list[a-f]|||
-|user[a-f]|||
-|verb[a-c]|||
+|options||not supported|
+|presort||not supported|
+|related||not supported|
+|relatedoptions||not supported|
+|relatedtype||not supported|
+|relatedstring||not supported|
+|sortkey||not supported|
+|sortname||not supported|
+|sortshorthand||not supported|
+|sorttitle||not supported|
+|xdata||inherits fields from other items. Can we parse this?|
+|xref||Establishes a parent-child relationship in biblatex, but without inheriting data => no need to parse this.|
+|name[a-c]||not supported|
+|name[a-c]type||not supported|
+|list[a-f]||not supported|
+|user[a-f]||not supported|
+|verb[a-c]||not supported|
 |adress||=`location`|
 |annote||=`annotation`|
 |archiveprefix||=`eprinttype`|
