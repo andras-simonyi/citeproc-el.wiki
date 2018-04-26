@@ -143,8 +143,8 @@ What is more, some styles (e.g. biblatex-mla, biblatex-chicago, biblatex-apa) de
 |series|||
 |shortauthor|||
 |shorteditor|||
-|shorthand|||
-|shorthandintro|||
+|shorthand||not supported|
+|shorthandintro||not supported|
 |shortjournal|||
 |shortseries|||
 |shorttitle|||
