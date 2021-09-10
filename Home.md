@@ -1,3 +1,7 @@
+## Usage tips and tricks
+- [LaTeX styling](https://github.com/andras-simonyi/citeproc-el/wiki/LaTeX-styling)
+- [Inline bibliographies with Org](https://github.com/andras-simonyi/citeproc-el/wiki/Inline-bibliographies-with-Org)
+
 ## Development
 Ideas and useful information for the further development of citeproc-el and related software.
 
